@@ -1,84 +1,56 @@
 <!doctype html><html lang="ur-Latn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Happy Birthday, Meri Jaan</title>
-<meta name="claude:search" content="A romantic birthday greeting page in Roman Urdu. The visitor opens a gift button and scrolls through photos and loving messages, then blows out a candle.">
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#4a0f24;--paper:#fff6f4;--ink:#3a1220;--soft:#f6c9cf;--gold:#e8bd6a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark}
 @media(prefers-color-scheme:dark){:root{--bg:#24060f;--paper:#f3e4e2}}
-body{margin:0;background:var(--bg);color:var(--soft);font:1.05rem/1.7 Lora,Georgia,serif;text-align:center;overflow-x:hidden}
-h1,h2{font-family:"Great Vibes",cursive;font-weight:400;color:var(--gold);line-height:1.2;margin:.3em 0}
-h1{font-size:clamp(3rem,13vw,5.5rem)}h2{font-size:2.6rem}
-section{max-width:30rem;margin:0 auto;padding:3rem 1.2rem}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 50% 0,#8a1f46,var(--bg) 70%) fixed var(--bg);color:var(--soft);font:1.05rem/1.7 Lora,Georgia,serif;text-align:center;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Great Vibes",cursive;font-weight:400;color:var(--gold);line-height:1.2;margin:.25em 0;text-shadow:0 0 12px #e8bd6a66}
+h1{font-size:clamp(3rem,13vw,5rem)}h2{font-size:2.4rem}
+section{max-width:30rem;margin:0 auto;padding:1rem;position:relative}
 img{display:block;width:100%;height:auto;cursor:zoom-in}
-figure{margin:1.5rem 0;background:var(--paper);color:var(--ink);padding:.7rem .7rem 1rem;box-shadow:0 18px 40px #0007;font-style:italic}
-figcaption{padding-top:.8rem}
-.tilt{transform:rotate(-2deg)}.tilt2{transform:rotate(2deg)}
-.arch{border-radius:50% 50% 0 0/28% 28% 0 0;border:3px solid var(--gold);padding:6px;overflow:hidden}
+figure{margin:.6rem 0;background:var(--paper);color:var(--ink);padding:.6rem .6rem .9rem;box-shadow:0 10px 24px #0006;font-style:italic;border-radius:6px;border:2px solid var(--gold)}
+figcaption{padding-top:.7rem}
+.tilt{transform:rotate(-1.5deg)}.tilt2{transform:rotate(1.5deg)}
+.arch{border-radius:50% 50% 0 0/28% 28% 0 0;border:3px solid var(--gold);padding:6px;overflow:hidden;box-shadow:0 0 24px #ff8fa355}
 .arch img{border-radius:inherit}
 button{font:inherit;background:var(--gold);color:#3a1220;border:0;border-radius:3rem;padding:.8rem 2rem;cursor:pointer}
-#gate{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+#gate{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+#main{padding:0 .7rem 2.5rem}
 #main[hidden]{display:none}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
 #flame{font-size:2.5rem;height:3rem;line-height:3rem}#cake{font-size:5rem;line-height:1}
-.h{position:fixed;top:-2rem;pointer-events:none;animation:fall 5s linear forwards}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.h{display:none}}
-
-body{background:radial-gradient(circle at 50% 0,#8a1f46,var(--bg) 70%) fixed var(--bg)}
-h1,h2{text-shadow:0 0 18px #e8bd6a88;animation:glow 3s ease-in-out infinite alternate}
-@keyframes glow{to{text-shadow:0 0 32px #ff8fa3}}
-#env{font-size:7rem;line-height:1.2;animation:beat 1.4s ease-in-out infinite}
-@keyframes beat{15%,45%{transform:scale(1.18)}30%,60%{transform:scale(1)}}
-.up{position:fixed;bottom:-3rem;z-index:-1;color:#ff8fa3;opacity:.5;animation:rise linear forwards;pointer-events:none}
-@keyframes rise{to{transform:translate(3rem,-120vh) rotate(40deg)}}
-.rv{opacity:0;transform:translateY(60px) scale(.9);transition:1.1s cubic-bezier(.2,.8,.2,1)}
+.h{position:fixed;top:-2rem;pointer-events:none;will-change:transform;animation:fall 4.5s linear forwards;z-index:4}
+@keyframes fall{to{transform:translate3d(0,110vh,0) rotate(240deg)}}
+.rv{opacity:0;transform:translate3d(0,22px,0);transition:opacity .65s ease,transform .65s ease}
 .rv.on{opacity:1;transform:none}
-.arch img{animation:zoom 9s ease-in-out infinite alternate}
-@keyframes zoom{to{transform:scale(1.12)}}
-figure{transition:transform .5s}figure:hover{transform:scale(1.03)}
-#type{min-height:12em}
-.love{display:block;width:100%;margin:.7rem 0;background:#ffffff14;color:var(--soft);border:1px solid var(--gold)}
+#type{min-height:10em}
+.love{display:block;width:100%;margin:.6rem 0;background:#ffffff14;color:var(--soft);border:1px solid var(--gold)}
 #music{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));padding:.5rem 1rem;z-index:5}
 #ytbg{position:fixed;width:1px;height:1px;bottom:0;right:0;opacity:0;pointer-events:none;border:0}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.up{display:none}}
-
-.sh{font-family:"Great Vibes",cursive;font-size:2rem;line-height:1.7;color:#ffe3e8;max-width:28rem;margin:0 auto;padding:2.5rem 1.2rem}
-.sh::before,.sh::after{content:"❦";display:block;color:var(--gold);font-size:1.4rem}
-.petal{position:fixed;top:-2rem;width:14px;height:18px;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#ff9bb0,#c2184b);pointer-events:none;animation:fall 8s linear forwards;z-index:4}
-.star{position:fixed;z-index:-1;width:3px;height:3px;border-radius:50%;background:#ffe9b8;animation:tw 2s ease-in-out infinite alternate}
-@keyframes tw{to{opacity:.1}}
-.spark{position:fixed;pointer-events:none;z-index:6;animation:pop .9s ease-out forwards}
-@keyframes pop{to{transform:translate(var(--x),var(--y)) scale(1.6);opacity:0}}
-.arch{box-shadow:0 0 45px #ff8fa3aa}
-#yes{font-size:1.2rem;animation:beat 1.4s ease-in-out infinite}
-.card{background:#ffffff12;border:1px solid #e8bd6a77;border-radius:1rem;padding:1.2rem;margin:1.5rem 0}
-details{margin:.8rem 0;border:1px solid var(--gold);border-radius:.8rem;padding:.9rem}summary{cursor:pointer;color:var(--gold)}
-a.song{display:inline-block;background:var(--gold);color:#3a1220;border-radius:3rem;padding:.8rem 1.6rem;text-decoration:none;margin-top:.6rem}
-#zoom{position:fixed;inset:0;z-index:50;background:#000e;display:flex;align-items:center;justify-content:center;padding:1rem;backdrop-filter:blur(8px);cursor:zoom-out}
+.sh{font-family:"Great Vibes",cursive;font-size:1.95rem;line-height:1.5;color:#ffe3e8;max-width:28rem;margin:0 auto;padding:1.2rem 1rem}
+.sh::before{content:"❦";display:block;color:var(--gold);font-size:1.3rem}
+.petal{position:fixed;top:-2rem;width:12px;height:16px;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#ff9bb0,#c2184b);pointer-events:none;will-change:transform;animation:fall 7.5s linear forwards;z-index:3}
+.spark{position:fixed;pointer-events:none;z-index:6;will-change:transform,opacity;animation:pop .75s ease-out forwards}
+@keyframes pop{to{transform:translate3d(var(--x),var(--y),0) scale(1.4);opacity:0}}
+#yes{font-size:1.15rem;animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{15%,45%{transform:scale(1.08)}30%,60%{transform:scale(1)}}
+.card{background:#2d0916cc;border:1px solid #e8bd6a66;border-radius:1rem;padding:.9rem;margin:.5rem 0}
+details{margin:.7rem 0;border:1px solid var(--gold);border-radius:.8rem;padding:.8rem}summary{cursor:pointer;color:var(--gold)}
+a.song{display:inline-block;background:var(--gold);color:#3a1220;border-radius:3rem;padding:.75rem 1.5rem;text-decoration:none;margin-top:.6rem}
+#zoom{position:fixed;inset:0;z-index:50;background:#000e;display:flex;align-items:center;justify-content:center;padding:1rem;cursor:zoom-out}
 #zoom[hidden]{display:none}
-#zoom img{max-width:100%;max-height:92vh;width:auto;border:2px solid var(--gold);border-radius:10px;box-shadow:0 0 40px #ff8fa366;cursor:zoom-out}
-
-section{box-sizing:border-box;position:relative;perspective:900px;padding:1rem 1rem}
-section.sh{padding:1rem;line-height:1.5}section.sh::after{display:none}#gate{min-height:100vh}
-section h2{margin:.2em 0 .3em}section p{margin:.5em 0}p.sh{padding:1rem 0}
-main>section:not(.sh){max-width:27rem;margin:.4rem auto;background:linear-gradient(160deg,#ffffff1c,#ffffff08);border:1px solid #e8bd6a55;border-radius:1.6rem;backdrop-filter:blur(10px);box-shadow:0 10px 35px #0006}
-main{padding:0 .7rem 2rem}figure{margin:.6rem 0}
-.rv{opacity:0;transform:none;transition:opacity 1s}.rv.on{opacity:1}
-.rv>*{opacity:0;transform:translateY(30px) rotateX(25deg) scale(.92);transition:1.2s cubic-bezier(.2,.9,.2,1.2)}
-.rv.on>*{opacity:1;transform:none}
-.rv.on>:nth-child(2){transition-delay:.3s}.rv.on>:nth-child(3){transition-delay:.6s}.rv.on>:nth-child(n+4){transition-delay:.9s}
-figure{border-radius:6px;border:2px solid var(--gold);box-shadow:0 0 50px #ff6f9180,0 25px 50px #0009}
-.rv.on>figure{animation:float 5s 1.5s ease-in-out infinite}
-@keyframes float{50%{translate:0 -14px;rotate:1.2deg}}
-#back{position:fixed;inset:-40px;z-index:-2;background:center/cover;filter:blur(28px) brightness(.3) saturate(1.4);transition:background-image 1.2s}
+#zoom img{max-width:100%;max-height:92vh;width:auto;border:2px solid var(--gold);border-radius:10px;cursor:zoom-out}
+main>section:not(.sh){max-width:27rem;margin:.5rem auto;background:linear-gradient(160deg,#5a132bcc,#2e0817dd);border:1px solid #e8bd6a4d;border-radius:1.4rem;box-shadow:0 8px 20px #0005}
 #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
-#box{width:130px;height:140px;position:relative;margin:1rem auto;animation:beat 1.4s infinite}
-#box i{position:absolute;left:0;right:0;background:linear-gradient(90deg,#c2185b 42%,var(--gold) 42% 58%,#c2185b 58%);border-radius:6px;transition:1s}
+#box{width:130px;height:140px;position:relative;margin:1rem auto;animation:beat 1.6s infinite}
+#box i{position:absolute;left:0;right:0;background:linear-gradient(90deg,#c2185b 42%,var(--gold) 42% 58%,#c2185b 58%);border-radius:6px;transition:transform .9s,opacity .9s}
 .base{bottom:0;height:90px}.lid{top:22px;height:30px;margin:0 -10px;box-shadow:0 5px 10px #0006;z-index:1}
-.opening .lid{transform:translate(60px,-90px) rotate(50deg);opacity:0}
-.card{backdrop-filter:blur(8px);box-shadow:0 0 20px #ff8fa344;margin:.5rem 0;padding:.8rem}
-</style></head><body><div id="back"></div><canvas id="fx"></canvas>
+.opening .lid{transform:translate3d(60px,-90px,0) rotate(50deg);opacity:0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal,.h{display:none}}
+</style></head><body><canvas id="fx"></canvas>
 <div id="zoom" hidden><img id="zoomImg" alt="Zoomed photo"></div>
 <iframe id="ytbg" src="" allow="autoplay; encrypted-media" title="Laal Ishq"></iframe>
 <section id="gate"><div id="box" aria-hidden="true"><i class="lid"></i><i class="base"></i></div><h1>Meri Jaan,</h1><p>oye birthday girl, tumhare liye kuch hai 😘</p><button id="open">Jaldi kholo na ❤</button></section>
@@ -87,14 +59,14 @@ figure{border-radius:6px;border:2px solid var(--gold);box-shadow:0 0 50px #ff6f9
 <div class="arch"><img src="p7.jpg" alt="Laal jore mein"></div></section>
 <section class="sh">11-12 saal se ek hi ziddi ladki,<br>aur mujhe wahi chahiye</section>
 <section class="sh">Sheher bhar mein log hazaron,<br>meri nazar ka ghar sirf tum</section>
-<section><h2>Tum aur main</h2><figure class="tilt"><img src="p2.jpg" alt="Hum dono saath khare"><figcaption>Saath khare ache lagte hain na? Mujhe to pehle se pata tha 😌</figcaption></figure></section>
+<section><h2>Tum aur main</h2><figure class="tilt"><img src="p2.jpg" loading="lazy" alt="Hum dono saath khare"><figcaption>Saath khare ache lagte hain na? Mujhe to pehle se pata tha 😌</figcaption></figure></section>
 <section class="sh">Chaand waand chhoro,<br>mujhe to tumhara phoola hua munh bhi pyara hai</section>
-<section><h2>Uff yeh muskurahat</h2><figure class="tilt2"><img src="p1.jpg" alt="Gulabi jore mein"><figcaption>Bas yahi smile dekh kar main har baar haar jata hoon.</figcaption></figure></section>
+<section><h2>Uff yeh muskurahat</h2><figure class="tilt2"><img src="p1.jpg" loading="lazy" alt="Gulabi jore mein"><figcaption>Bas yahi smile dekh kar main har baar haar jata hoon.</figcaption></figure></section>
 <section class="sh">Larti bhi tum ho, manati bhi tum,<br>dil mein rehti bhi sirf tum</section>
-<section><h2>Mera sukoon</h2><figure class="tilt2"><img src="p5.jpg" alt="Hamari selfie"><figcaption>Tum paas ho to duniya jaye bhaar mein.</figcaption></figure></section>
-<section><h2>Purani yaadein</h2><div class="row"><figure class="tilt"><img src="p3.jpg" alt="Purani tasveer"></figure><figure class="tilt2"><img src="p4.jpg" alt="Purani tasveer"></figure></div><p>Kitna waqt guzar gaya yaar, aur har yaad ab bhi taaza hai.</p></section>
+<section><h2>Mera sukoon</h2><figure class="tilt2"><img src="p5.jpg" loading="lazy" alt="Hamari selfie"><figcaption>Tum paas ho to duniya jaye bhaar mein.</figcaption></figure></section>
+<section><h2>Purani yaadein</h2><div class="row"><figure class="tilt"><img src="p3.jpg" loading="lazy" alt="Purani tasveer"></figure><figure class="tilt2"><img src="p4.jpg" loading="lazy" alt="Purani tasveer"></figure></div><p>Kitna waqt guzar gaya yaar, aur har yaad ab bhi taaza hai.</p></section>
 <section class="sh">Itne saal jhel liya hai,<br>ab umar bhar bhi nahi chhorunga 😜</section>
-<section><h2>Har mausam, sirf tum</h2><figure class="tilt"><img src="p6.jpg" alt="Sardi ki raat ki selfie"><figcaption>Thand lage to jacket meri, gussa aaye to bhi main hi 😄</figcaption></figure></section>
+<section><h2>Har mausam, sirf tum</h2><figure class="tilt"><img src="p6.jpg" loading="lazy" alt="Sardi ki raat ki selfie"><figcaption>Thand lage to jacket meri, gussa aaye to bhi main hi 😄</figcaption></figure></section>
 <section class="sh">Bas April aa jaye,<br>phir tum officially meri</section>
 <section><h2>April ka intezaar</h2><p id="type" aria-live="off"></p></section>
 <section><h2>Pakke waade, cross fingers nahi</h2><div class="card">Tumhari lambi kahani poori sununga, beech mein sounga nahi.</div><div class="card">Ghalti kisi ki bhi ho, manane pehle main aaunga.</div><div class="card">Tumhare har khwab mein tumhari team mein rahunga.</div><div class="card">Mushkil waqt aaye to haath aur zor se pakrunga.</div><div class="card">Roz hansaunga, chahe ghatiya joke hi kyun na ho.</div><div class="card">Tumhari izzat hamesha sab se pehle.</div><div class="card">Har saal birthday yaad rakhunga, pakka.</div></section>
@@ -109,7 +81,7 @@ figure{border-radius:6px;border:2px solid var(--gold);box-shadow:0 0 50px #ff6f9
 <section><div class="card"><h2>Hamari pehli Eid</h2><p>Tum poochogi kaisi lag rahi hoon, main bolunga theek, phir maar khaunga.</p></div></section>
 <section><div class="card"><h2>Budhapa</h2><p>Daant nakli honge, magar larai asli hogi.</p></div></section>
 <section><h2>Yeh tab kholna</h2><details><summary>Jab udaas ho</summary><p>Idhar aao, main hoon na. Sab theek ho jayega.</p></details><details><summary>Jab meri yaad aaye</summary><p>Call karo na, soch kya rahi ho?</p></details><details><summary>Jab mujh pe gussa aaye</summary><p>Daant lo, maar lo, bas block mat karna 🙈</p></details><details><summary>Jab neend na aaye</summary><p>April socho aur so jao, moti neend mubarak.</p></details></section>
-<section><h2>14 April tak</h2><p>jab tum hamesha ke liye meri ho jaogi 💍</p><div id="cd" class="card" style="font-size:1.5rem;color:var(--gold)"></div></section>
+<section><h2>14 April tak</h2><p>jab tum hamesha ke liye meri ho jaogi 💍</p><div id="cd" class="card" style="font-size:1.45rem;color:var(--gold)"></div></section>
 <section><h2>Hamara safar</h2><div class="card">🌱 11-12 saal ka saath, aur ginti jari hai</div><div class="card">🎂 24 December: tumhara din, meri Eid</div><div class="card">💍 Aaj: tum meri fiancée</div><div class="card">🌹 14 April: meri dulhan, InshaAllah</div></section>
 <section><h2>Chhota sa imtihan</h2><p>Kaun zyada pyar karta hai?</p><button class="love quiz" data-a="Ghalat! Main zyada karta hoon 😌">Main</button><button class="love quiz" data-a="Bilkul sahi! Pehli dafa maan gayi 😂">Tum</button><p id="qa" aria-live="polite"></p></section>
 <section><h2>Band lifafa</h2><details><summary>💌 Sirf birthday girl kholay</summary><p>Yeh coupon hai: ek birthday treat, jagah tumhari, bill mera. Saath mein ek lambi walk aur meri poori tawajju, phone band. Expiry: kabhi nahi.</p><a class="song" href="https://wa.me/923112799866?text=Treat%20accepted!%20Kab%20chalna%20hai%3F%20%E2%9D%A4" target="_blank" rel="noopener">💬 WhatsApp par accept karo</a></details></section>
@@ -123,39 +95,34 @@ const yt=document.getElementById('ytbg'),mb=document.getElementById('music');let
 function startSong(){yt.src='https://www.youtube.com/embed/GEH3Aev0uME?autoplay=1&loop=1&playlist=GEH3Aev0uME&enablejsapi=1';playing=true;mb.hidden=false;mb.textContent='🎵 Gaana band karein'}
 mb.onclick=()=>{if(playing){yt.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}','*');playing=false;mb.textContent='🎵 Gaana chalayein'}else{yt.contentWindow.postMessage('{"event":"command","func":"playVideo","args":""}','*');playing=true;mb.textContent='🎵 Gaana band karein'}};
 
-function rain(){for(let i=0;i<35;i++){const s=document.createElement('span');s.className='h';s.textContent=['❤','🌸','✨'][i%3];s.style.left=Math.random()*95+'vw';s.style.animationDelay=Math.random()*2+'s';s.style.color='#ff8fa3';document.body.appendChild(s);setTimeout(()=>s.remove(),8000)}}
-document.getElementById('open').onclick=()=>{document.getElementById('open').hidden=true;document.getElementById('box').classList.add('opening');startSong();show();setTimeout(()=>{document.getElementById('gate').remove();document.getElementById('main').hidden=false;scrollTo(0,0);rain()},1400)};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function rain(){if(calm)return;for(let i=0;i<16;i++){const s=document.createElement('span');s.className='h';s.textContent=['❤','🌸','✨'][i%3];s.style.left=Math.random()*92+'vw';s.style.animationDelay=Math.random()*1.5+'s';s.style.color='#ff8fa3';document.body.appendChild(s);setTimeout(()=>s.remove(),6500)}}
+document.getElementById('open').onclick=()=>{document.getElementById('open').hidden=true;document.getElementById('box').classList.add('opening');startSong();show();setTimeout(()=>{document.getElementById('gate').remove();document.getElementById('main').hidden=false;scrollTo(0,0);rain()},1200)};
 document.getElementById('blow').onclick=()=>{document.getElementById('flame').textContent='';document.getElementById('msg').textContent='Aameen! Waise wish mein main hi tha na? 😏';rain()};
 
-const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-setInterval(()=>{if(calm||document.hidden)return;const e=document.createElement('span');e.className='up';e.textContent=Math.random()<.7?'❤':'✿';e.style.left=Math.random()*95+'vw';e.style.fontSize=1+Math.random()*1.8+'rem';e.style.animationDuration=7+Math.random()*6+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),13000)},600);
 const letter="Oye meri jaan, 11-12 saal ho gaye saath, aur ab April mein InshaAllah tum meri biwi ban jaogi. Yaqeen hota hai? Allah tumhein lambi umar aur dher saari khushiyan de. Larna jitna marzi, bas saath rehna. ❤";
 let typed=false;
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('on');const t=e.target.querySelector('#type');if(t&&!typed){typed=true;let i=0;const c=[...letter],k=setInterval(()=>{t.textContent+=c[i++];if(i>=c.length)clearInterval(k)},45)}}),{threshold:.08});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('on');io.unobserve(e.target);const t=e.target.querySelector('#type');if(t&&!typed){typed=true;let i=0;const c=[...letter],k=setInterval(()=>{t.textContent+=c[i++];if(i>=c.length)clearInterval(k)},40)}}),{threshold:.08});
 document.querySelectorAll('main section').forEach(x=>{x.classList.add('rv');io.observe(x)});
 document.querySelectorAll('.love:not(.quiz)').forEach(b=>b.onclick=()=>{b.textContent=b.dataset.t;rain()});
 
-for(let i=0;i<60;i++){const e=document.createElement('span');e.className='star';e.style.left=Math.random()*100+'vw';e.style.top=Math.random()*100+'vh';e.style.animationDelay=Math.random()*3+'s';document.body.appendChild(e)}
-setInterval(()=>{if(calm||document.hidden)return;const e=document.createElement('span');e.className='petal';e.style.left=Math.random()*95+'vw';document.body.appendChild(e);setTimeout(()=>e.remove(),8000)},450);
-function burst(x,y,n){if(calm)return;for(let i=0;i<n;i++){const e=document.createElement('span');e.className='spark';e.textContent=['❤','✨','💖'][i%3];e.style.left=x+'px';e.style.top=y+'px';e.style.setProperty('--x',(Math.random()-.5)*(n*9)+'px');e.style.setProperty('--y',(Math.random()-.5)*(n*9)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),900)}}
-addEventListener('pointerdown',e=>burst(e.clientX,e.clientY,6));
-document.getElementById('yes').onclick=e=>{e.target.hidden=true;document.getElementById('ans').hidden=false;burst(innerWidth/2,innerHeight/2,50);rain()};
+setInterval(()=>{if(calm||document.hidden)return;const e=document.createElement('span');e.className='petal';e.style.left=Math.random()*92+'vw';document.body.appendChild(e);setTimeout(()=>e.remove(),7600)},1800);
+function burst(x,y,n){if(calm)return;for(let i=0;i<n;i++){const e=document.createElement('span');e.className='spark';e.textContent=['❤','✨','💖'][i%3];e.style.left=x+'px';e.style.top=y+'px';e.style.setProperty('--x',(Math.random()-.5)*(n*8)+'px');e.style.setProperty('--y',(Math.random()-.5)*(n*8)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),800)}}
+addEventListener('pointerdown',e=>{if(e.target.tagName!=='IMG')burst(e.clientX,e.clientY,4)});
+document.getElementById('yes').onclick=e=>{e.target.hidden=true;document.getElementById('ans').hidden=false;burst(innerWidth/2,innerHeight/2,20);rain()};
 
-const cv=document.getElementById('fx'),cx=cv.getContext('2d');let ps=[];
+const cv=document.getElementById('fx'),cx=cv.getContext('2d');let ps=[],raf=0;
 function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
-function boom(){const x=Math.random()*cv.width,y=Math.random()*cv.height*.6,h=[340,45,0,300][Math.random()*4|0];for(let i=0;i<60;i++){const a=i/60*6.283,t=a,k=.16+Math.random()*.03;ps.push({x,y,h,l:1,vx:16*Math.sin(t)**3*k,vy:-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))*k})}}
-(function draw(){cx.clearRect(0,0,cv.width,cv.height);ps=ps.filter(p=>p.l>0);for(const p of ps){p.x+=p.vx;p.y+=p.vy;p.vy+=.012;p.l-=.011;cx.fillStyle=`hsla(${p.h},95%,70%,${p.l})`;cx.beginPath();cx.arc(p.x,p.y,2.6,0,7);cx.fill()}requestAnimationFrame(draw)})();
-function show(){if(calm)return;for(let i=0;i<6;i++)setTimeout(boom,i*350)}
-document.getElementById('yes').addEventListener('click',()=>{show();setTimeout(show,2200)});
+function draw(){cx.clearRect(0,0,cv.width,cv.height);ps=ps.filter(p=>p.l>0);for(const p of ps){p.x+=p.vx;p.y+=p.vy;p.vy+=.015;p.l-=.015;cx.fillStyle=`hsla(${p.h},95%,70%,${p.l})`;cx.beginPath();cx.arc(p.x,p.y,2.5,0,7);cx.fill()}if(ps.length)raf=requestAnimationFrame(draw);else raf=0}
+function boom(){const x=Math.random()*cv.width,y=Math.random()*cv.height*.55,h=[340,45,0,300][Math.random()*4|0];for(let i=0;i<36;i++){const a=i/36*6.283,k=.16+Math.random()*.03;ps.push({x,y,h,l:1,vx:16*Math.sin(a)**3*k,vy:-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))*k})}if(!raf)raf=requestAnimationFrame(draw)}
+function show(){if(calm)return;for(let i=0;i<4;i++)setTimeout(boom,i*380)}
+document.getElementById('yes').addEventListener('click',()=>{show();setTimeout(show,1800)});
 document.getElementById('blow').addEventListener('click',show);
-const back=document.getElementById('back');back.style.backgroundImage='url(p7.jpg)';
-const bg=new IntersectionObserver(es=>es.forEach(e=>{const i=e.target.querySelector('img');if(e.isIntersecting&&i)back.style.backgroundImage=`url(${i.getAttribute('src')})`}),{threshold:.4});
-document.querySelectorAll('main section').forEach(x=>bg.observe(x));
 
 const zoom=document.getElementById('zoom'),zoomImg=document.getElementById('zoomImg');
 document.querySelectorAll('main img').forEach(im=>im.addEventListener('click',()=>{zoomImg.src=im.src;zoom.hidden=false}));
 zoom.addEventListener('click',()=>{zoom.hidden=true});
-</script><script>
+
 const cd=document.getElementById('cd');function tick(){const d=Math.max(0,new Date('2027-04-14T00:00:00+05:00')-Date.now()),f=Math.floor;cd.textContent=d?f(d/864e5)+' din, '+f(d/36e5)%24+' ghante, '+f(d/6e4)%60+' minute, '+f(d/1e3)%60+' second':'Aaj hamari shadi hai ❤'}tick();setInterval(tick,1000);
 document.querySelectorAll('.quiz').forEach(b=>b.addEventListener('click',()=>{document.getElementById('qa').textContent=b.dataset.a;rain()}));
 </script>
