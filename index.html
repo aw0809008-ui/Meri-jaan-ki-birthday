@@ -40,6 +40,7 @@ figure{transition:transform .5s}figure:hover{transform:scale(1.03)}
 #type{min-height:12em}
 .love{display:block;width:100%;margin:.7rem 0;background:#ffffff14;color:var(--soft);border:1px solid var(--gold)}
 #music{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));padding:.5rem 1rem;z-index:5}
+#ytbg{position:fixed;width:1px;height:1px;bottom:0;right:0;opacity:0;pointer-events:none;border:0}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.up{display:none}}
 
 .sh{font-family:"Great Vibes",cursive;font-size:2rem;line-height:1.7;color:#ffe3e8;max-width:28rem;margin:0 auto;padding:2.5rem 1.2rem}
@@ -79,11 +80,11 @@ figure{border-radius:6px;border:2px solid var(--gold);box-shadow:0 0 50px #ff6f9
 .card{backdrop-filter:blur(8px);box-shadow:0 0 20px #ff8fa344;margin:.5rem 0;padding:.8rem}
 </style></head><body><div id="back"></div><canvas id="fx"></canvas>
 <div id="zoom" hidden><img id="zoomImg" alt="Zoomed photo"></div>
+<iframe id="ytbg" src="" allow="autoplay; encrypted-media" title="Laal Ishq"></iframe>
 <section id="gate"><div id="box" aria-hidden="true"><i class="lid"></i><i class="base"></i></div><h1>Meri Jaan,</h1><p>oye birthday girl, tumhare liye kuch hai 😘</p><button id="open">Jaldi kholo na ❤</button></section>
 <main id="main" hidden>
 <section><h1>Happy Birthday!</h1><p>Meri jaan, meri jhagralu, meri sab kuch. 11-12 saal ho gaye, aur dil ab bhi tum par hi atka hai.</p>
-<div class="arch"><img src="p7.jpg" alt="Laal jore mein"></div>
-<div class="card"><p>🎵 Hum dono ke liye ek gaana</p><a class="song" href="https://www.youtube.com/watch?v=GEH3Aev0uME" target="_blank" rel="noopener">▶ Laal Ishq – Arijit Singh</a></div></section>
+<div class="arch"><img src="p7.jpg" alt="Laal jore mein"></div></section>
 <section class="sh">11-12 saal se ek hi ziddi ladki,<br>aur mujhe wahi chahiye</section>
 <section class="sh">Sheher bhar mein log hazaron,<br>meri nazar ka ghar sirf tum</section>
 <section><h2>Tum aur main</h2><figure class="tilt"><img src="p2.jpg" alt="Hum dono saath khare"><figcaption>Saath khare ache lagte hain na? Mujhe to pehle se pata tha 😌</figcaption></figure></section>
@@ -111,15 +112,19 @@ figure{border-radius:6px;border:2px solid var(--gold);box-shadow:0 0 50px #ff6f9
 <section><h2>14 April tak</h2><p>jab tum hamesha ke liye meri ho jaogi 💍</p><div id="cd" class="card" style="font-size:1.5rem;color:var(--gold)"></div></section>
 <section><h2>Hamara safar</h2><div class="card">🌱 11-12 saal ka saath, aur ginti jari hai</div><div class="card">🎂 24 December: tumhara din, meri Eid</div><div class="card">💍 Aaj: tum meri fiancée</div><div class="card">🌹 14 April: meri dulhan, InshaAllah</div></section>
 <section><h2>Chhota sa imtihan</h2><p>Kaun zyada pyar karta hai?</p><button class="love quiz" data-a="Ghalat! Main zyada karta hoon 😌">Main</button><button class="love quiz" data-a="Bilkul sahi! Pehli dafa maan gayi 😂">Tum</button><p id="qa" aria-live="polite"></p></section>
-<section><h2>Band lifafa</h2><details><summary>💌 Sirf birthday girl kholay</summary><p>Yeh coupon hai: ek birthday treat, jagah tumhari, bill mera. Saath mein ek lambi walk aur meri poori tawajju, phone band. Expiry: kabhi nahi.</p><a class="song" href="https://wa.me/?text=Treat%20accepted!%20Kab%20chalna%20hai%3F%20%E2%9D%A4" target="_blank" rel="noopener">💬 WhatsApp par accept karo</a></details></section>
+<section><h2>Band lifafa</h2><details><summary>💌 Sirf birthday girl kholay</summary><p>Yeh coupon hai: ek birthday treat, jagah tumhari, bill mera. Saath mein ek lambi walk aur meri poori tawajju, phone band. Expiry: kabhi nahi.</p><a class="song" href="https://wa.me/923112799866?text=Treat%20accepted!%20Kab%20chalna%20hai%3F%20%E2%9D%A4" target="_blank" rel="noopener">💬 WhatsApp par accept karo</a></details></section>
 <section><h2>Mere dil ka khat</h2><p>Meri jaan,</p><p>11-12 saal ho gaye, aur aaj bhi tumhara message aaye to dil waise hi dharakta hai.</p><p>Maine duniya mein bohot kuch chaha, magar jise har dua mein maanga, woh sirf tum ho.</p><p>Tum meri aadat nahi, meri zaroorat ho. Meri subah ka pehla khayal, raat ki aakhri soch.</p><p>Thak jata hoon to tumhari awaaz ghar lagti hai. Khush hota hoon to sab se pehle tumhein batane ka dil karta hai.</p><p>Agar zindagi dobara mile, to main phir tumhein hi dhoondunga, aur is baar aur bhi jaldi.</p><p>Bas April aa jaye. Phir har subah aankh khule to saamne tum ho. ❤</p></section>
 <section class="sh">Tum se mohabbat ki thi,<br>tum se hi hai,<br>aur har saans tak tum se hi rahegi</section>
 <section><h2>Wish maango</h2><div id="flame">🔥</div><div id="cake">🎂</div><p id="msg" aria-live="polite">Aankhein band karo, wish maango, aur cheating mat karna.</p><button id="blow">Phoonk maaro</button><p>Sirf tumhara ❤</p></section>
 <section><h2>Ek aakhri sawal</h2><p>Saari umar mujhe jhelogi?</p><button id="yes">Haan, hamesha ❤</button><p id="ans" class="sh" aria-live="polite" hidden>Bas, mujhe zindagi se aur kuch nahi chahiye.<br>I love you, meri jaan. Kal bhi, aaj bhi, aakhri saans tak. 💞</p></section>
-</main><button id="music" hidden>🎵 Dhun band karein</button>
+</main><button id="music" hidden>🎵 Gaana band karein</button>
 <script>
+const yt=document.getElementById('ytbg'),mb=document.getElementById('music');let playing=false;
+function startSong(){yt.src='https://www.youtube.com/embed/GEH3Aev0uME?autoplay=1&loop=1&playlist=GEH3Aev0uME&enablejsapi=1';playing=true;mb.hidden=false;mb.textContent='🎵 Gaana band karein'}
+mb.onclick=()=>{if(playing){yt.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}','*');playing=false;mb.textContent='🎵 Gaana chalayein'}else{yt.contentWindow.postMessage('{"event":"command","func":"playVideo","args":""}','*');playing=true;mb.textContent='🎵 Gaana band karein'}};
+
 function rain(){for(let i=0;i<35;i++){const s=document.createElement('span');s.className='h';s.textContent=['❤','🌸','✨'][i%3];s.style.left=Math.random()*95+'vw';s.style.animationDelay=Math.random()*2+'s';s.style.color='#ff8fa3';document.body.appendChild(s);setTimeout(()=>s.remove(),8000)}}
-document.getElementById('open').onclick=()=>{document.getElementById('open').hidden=true;document.getElementById('box').classList.add('opening');show();setTimeout(()=>{document.getElementById('gate').remove();document.getElementById('main').hidden=false;scrollTo(0,0);rain()},1400)};
+document.getElementById('open').onclick=()=>{document.getElementById('open').hidden=true;document.getElementById('box').classList.add('opening');startSong();show();setTimeout(()=>{document.getElementById('gate').remove();document.getElementById('main').hidden=false;scrollTo(0,0);rain()},1400)};
 document.getElementById('blow').onclick=()=>{document.getElementById('flame').textContent='';document.getElementById('msg').textContent='Aameen! Waise wish mein main hi tha na? 😏';rain()};
 
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -129,13 +134,6 @@ let typed=false;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('on');const t=e.target.querySelector('#type');if(t&&!typed){typed=true;let i=0;const c=[...letter],k=setInterval(()=>{t.textContent+=c[i++];if(i>=c.length)clearInterval(k)},45)}}),{threshold:.08});
 document.querySelectorAll('main section').forEach(x=>{x.classList.add('rv');io.observe(x)});
 document.querySelectorAll('.love:not(.quiz)').forEach(b=>b.onclick=()=>{b.textContent=b.dataset.t;rain()});
-let ac,timer;const mb=document.getElementById('music');
-function play(){ac=new (window.AudioContext||window.webkitAudioContext)();let n=0;
-const tone=(f,v,d)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.001,t);g.gain.exponentialRampToValueAtTime(v,t+.05);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)};
-const tune=[659,0,587,523,587,0,659,784,698,0,659,587,523,0,587,0],bass=[131,110,87,98];
-timer=setInterval(()=>{if(tune[n%16])tone(tune[n%16],.09,1.3);tone(bass[(n>>2)%4]*[2,3,4,3][n%4],.05,1.8);n++},430);mb.textContent='🎵 Dhun band karein'}
-mb.onclick=()=>{if(timer){clearInterval(timer);timer=0;ac.close();mb.textContent='🎵 Dhun chalayein'}else play()};
-document.getElementById('open').addEventListener('click',()=>{mb.hidden=false;play()});
 
 for(let i=0;i<60;i++){const e=document.createElement('span');e.className='star';e.style.left=Math.random()*100+'vw';e.style.top=Math.random()*100+'vh';e.style.animationDelay=Math.random()*3+'s';document.body.appendChild(e)}
 setInterval(()=>{if(calm||document.hidden)return;const e=document.createElement('span');e.className='petal';e.style.left=Math.random()*95+'vw';document.body.appendChild(e);setTimeout(()=>e.remove(),8000)},450);
